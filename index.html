@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verity — every scoop, on the record</title>
+<meta name="description" content="Check any batch of Man Matters whey: 20 lab tests, an amino-acid spike check, honest cost per 25 g of protein, and a free trial sachet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Verity home">
+    <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9.5 16.5l4.4 4.4 8.6-9.3" fill="none" stroke="var(--mint)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Verity</span><em>by Man Matters</em>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#verify">Batch check</a>
+    <a href="#value">Price</a>
+    <a href="#range">Range</a>
+    <a href="#trial">Trial</a>
+  </nav>
+  <a class="btn btn-sm btn-mint" href="#trial">Free sachet</a>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow reveal"><span class="dot"></span> Prototype · sample data</p>
+      <h1 class="reveal d1">Every scoop,<br><em>on the record.</em></h1>
+      <p class="lede reveal d2">Type the batch code on your tub. See all 20 lab tests, the protein you actually get, and whether the amino acids were padded. No promises. Paperwork.</p>
+
+      <form class="batch-form reveal d3" id="batchForm" autocomplete="off" novalidate>
+        <label for="batchInput" class="sr">Batch code</label>
+        <div class="batch-field" id="batchField">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 9v6M12 9v6M16 9v6"/></svg>
+          <input id="batchInput" name="batch" placeholder="Enter batch code, e.g. MV-2611-A07" spellcheck="false" autocapitalize="characters" maxlength="16">
+          <button class="btn btn-mint" type="submit"><span>Verify batch</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="field-msg" id="batchMsg" role="alert"></p>
+        <div class="chips" aria-label="Try a sample batch">
+          <span>Try a sample</span>
+          <button type="button" class="chip" data-code="MV-2611-A07">MV-2611-A07</button>
+          <button type="button" class="chip" data-code="MV-2611-C12">MV-2611-C12</button>
+          <button type="button" class="chip" data-code="MV-2610-U03">MV-2610-U03</button>
+        </div>
+      </form>
+
+      <ul class="hero-stats reveal d4">
+        <li><b data-count="20">0</b><span>lab tests per batch</span></li>
+        <li><b data-count="14" data-suffix="%">0</b><span>under market average</span></li>
+        <li><b data-count="0" data-prefix="₹">0</b><span>to try a sachet</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-art reveal d2" aria-hidden="true">
+      <div class="orbit"><span></span><span></span></div>
+      <svg class="tub" viewBox="0 0 320 420" role="img" aria-label="Illustration of a whey protein tub">
+        <defs>
+          <linearGradient id="tubBody" x1="0" x2="1"><stop offset="0" stop-color="#0c1b15"/><stop offset=".35" stop-color="#16342a"/><stop offset=".7" stop-color="#0d1f18"/><stop offset="1" stop-color="#07110d"/></linearGradient>
+          <linearGradient id="lid" x1="0" x2="1"><stop offset="0" stop-color="#cfd8d3"/><stop offset=".5" stop-color="#f4f7f5"/><stop offset="1" stop-color="#aab7b0"/></linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7cf5c4" stop-opacity=".55"/><stop offset="1" stop-color="#7cf5c4" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="160" cy="395" rx="120" ry="14" fill="#000" opacity=".35"/>
+        <ellipse cx="160" cy="210" rx="170" ry="190" fill="url(#glow)"/>
+        <rect x="52" y="86" width="216" height="296" rx="22" fill="url(#tubBody)" stroke="#2a4d3f" stroke-width="1"/>
+        <rect x="46" y="56" width="228" height="46" rx="12" fill="url(#lid)"/>
+        <rect x="46" y="92" width="228" height="8" fill="#8a9993" opacity=".5"/>
+        <path d="M52 150h216" stroke="#7cf5c4" stroke-opacity=".35"/>
+        <text x="160" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="3" fill="#7cf5c4">MAN MATTERS</text>
+        <text x="160" y="214" text-anchor="middle" font-family="Instrument Serif, serif" font-size="60" fill="#f3efe6">Whey</text>
+        <text x="160" y="250" text-anchor="middle" font-family="Instrument Serif, serif" font-style="italic" font-size="30" fill="#7cf5c4">Isolate</text>
+        <rect x="92" y="278" width="136" height="64" rx="8" fill="#f3efe6"/>
+        <text x="160" y="298" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="1.5" fill="#0a1510">BATCH</text>
+        <text x="160" y="318" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#0a1510">MV-2611-A07</text>
+        <text x="160" y="333" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" letter-spacing="1" fill="#486357">SCAN · VERIFY · TRUST</text>
+        <text x="160" y="366" text-anchor="middle" font-family="Geist, sans-serif" font-size="9" fill="#8fb3a4">90 g protein / 100 g · 1 kg</text>
+      </svg>
+      <div class="float f1"><b>20/20</b><span>tests passed</span></div>
+      <div class="float f2"><i class="tick"></i><span>Spike check clear</span></div>
+      <div class="float f3"><b>₹83</b><span>per 25 g protein</span></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Protein by nitrogen</span><span>Heavy metals</span><span>Microbiology</span><span>Amino-acid profile</span><span>Banned substances</span><span>Mixability</span><span>Spike index</span><span>Sweetener %</span>
+      <span>Protein by nitrogen</span><span>Heavy metals</span><span>Microbiology</span><span>Amino-acid profile</span><span>Banned substances</span><span>Mixability</span><span>Spike index</span><span>Sweetener %</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="wrap">
+    <p class="eyebrow dark">Why this exists</p>
+    <h2 class="big reveal">Six customers told us the same thing: <em>they don't doubt the whey. They doubt whether they can trust it.</em></h2>
+    <div class="quotes">
+      <figure class="reveal"><blockquote>“At this price it looks like cheap whey.”</blockquote><figcaption>Interview, customer who switched brands</figcaption></figure>
+      <figure class="reveal d1"><blockquote>“I want to know it's not amino-spiked before I commit.”</blockquote><figcaption>Interview, customer who switched brands</figcaption></figure>
+      <figure class="reveal d2"><blockquote>“Let me try it first. Then I'll decide.”</blockquote><figcaption>Interview, customer who switched brands</figcaption></figure>
+    </div>
+    <p class="note">Paraphrased from six customer interviews. They switched to Avvatar, MuscleBlaze, Optimum Nutrition, Fusion, TrueBasics and GoodBuy.</p>
+  </div>
+</section>
+
+<!-- VERIFY -->
+<section class="verify" id="verify">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow dark">01 · Batch check</p>
+      <h2 class="big reveal">Paperwork, <em>not promises.</em></h2>
+      <p class="sub reveal d1">Every batch gets a public report. Enter a code above, or pick a sample.</p>
+    </div>
+
+    <div class="report-shell" id="reportShell">
+      <div class="report-empty" id="reportEmpty">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        <h3>Your report appears here</h3>
+        <p>Enter the code printed under the lid. Samples work too.</p>
+        <div class="chips center">
+          <button type="button" class="chip chip-light" data-code="MV-2611-A07">MV-2611-A07</button>
+          <button type="button" class="chip chip-light" data-code="MV-2611-C12">MV-2611-C12</button>
+          <button type="button" class="chip chip-light" data-code="MV-2610-U03">MV-2610-U03</button>
+        </div>
+      </div>
+
+      <div class="scanning" id="scanning" hidden>
+        <div class="scanbar"><i></i></div>
+        <p id="scanText">Reaching lab records…</p>
+      </div>
+
+      <div class="notfound" id="notFound" hidden>
+        <div class="nf-icon">?</div>
+        <h3>We couldn't find that batch</h3>
+        <p>Check the code under the lid. It looks like <code>MV-2611-A07</code>. If it still fails, your tub may not be ours.</p>
+        <button class="btn btn-ink" type="button" data-code="MV-2611-A07">Try a sample batch</button>
+      </div>
+
+      <article class="report" id="report" hidden></article>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section class="value" id="value">
+  <div class="wrap">
+    <div class="sec-head light">
+      <p class="eyebrow">02 · Honest price</p>
+      <h2 class="big reveal">Judge it per <em>gram of protein.</em></h2>
+      <p class="sub reveal d1">Price per kg hides how much of the powder is actually protein. Cost per 25 g of protein doesn't.</p>
+    </div>
+
+    <div class="calc">
+      <div class="calc-controls">
+        <div class="seg" role="tablist" aria-label="Type of whey">
+          <button class="seg-btn on" data-type="isolate" role="tab" aria-selected="true">Isolate</button>
+          <button class="seg-btn" data-type="concentrate" role="tab" aria-selected="false">Concentrate</button>
+        </div>
+
+        <div class="verdict">
+          <p class="v-label">Man Matters <span id="vType">isolate</span></p>
+          <p class="v-big"><span id="vPrice">₹83</span></p>
+          <p class="v-sub">per <span id="vServ">25</span> g of real protein</p>
+          <div class="v-pills">
+            <span class="pill" id="vKg">₹2,999 / kg</span>
+            <span class="pill" id="vPct">90% protein</span>
+            <span class="pill pill-good" id="vSave">14% under market</span>
+          </div>
+        </div>
+
+        <div class="slider">
+          <label for="serv">Protein per serving <output id="servOut">25 g</output></label>
+          <input type="range" id="serv" min="10" max="60" step="5" value="25">
+          <div class="ticks"><span>10 g</span><span>25 g</span><span>40 g</span><span>60 g</span></div>
+        </div>
+        <p class="fine">Competitor figures are indicative sample values from public retail listings, 2026. Prices move often.</p>
+      </div>
+
+      <div class="bars" id="bars" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- RANGE -->
+<section class="range" id="range">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow dark">03 · The range</p>
+      <h2 class="big reveal">More ways in. <em>Every sweetener printed.</em></h2>
+      <p class="sub reveal d1">Seven concentrate flavours, six isolate flavours, and a clean unflavoured option in both. Concept range.</p>
+    </div>
+
+    <div class="range-tabs">
+      <div class="seg seg-light" role="tablist" aria-label="Range type">
+        <button class="seg-btn on" data-range="concentrate" role="tab" aria-selected="true">Concentrate · ₹1,899/kg</button>
+        <button class="seg-btn" data-range="isolate" role="tab" aria-selected="false">Isolate · ₹2,999/kg</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="lowSweet"><span class="tg"></span> Lowest sweetener first</label>
+    </div>
+
+    <div class="flavours" id="flavours"></div>
+  </div>
+</section>
+
+<!-- TRIAL -->
+<section class="trial" id="trial">
+  <div class="wrap trial-grid">
+    <div class="trial-copy">
+      <p class="eyebrow">04 · Try before you commit</p>
+      <h2 class="big reveal">Taste it. Mix it. <em>Then decide.</em></h2>
+      <p class="sub">A 30 g sachet, free, delivered to your door. Check the batch code on it against the report.</p>
+      <ul class="steps">
+        <li><b>1</b><span>Pick a flavour</span></li>
+        <li><b>2</b><span>Tell us where to send it</span></li>
+        <li><b>3</b><span>Scan the sachet's batch code</span></li>
+      </ul>
+      <svg class="sachet" viewBox="0 0 220 280" aria-hidden="true">
+        <defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cf5c4"/><stop offset="1" stop-color="#2fb98c"/></linearGradient></defs>
+        <path d="M30 20h160l-8 20 8 20v180l-8 20H38l-8-20V60l8-20z" fill="url(#sg)"/>
+        <path d="M30 20h160" stroke="#07120e" stroke-width="2" stroke-dasharray="3 5" opacity=".4"/>
+        <text x="110" y="120" text-anchor="middle" font-family="Instrument Serif, serif" font-size="44" fill="#07120e">Verity</text>
+        <text x="110" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="#07120e">TRIAL · 30 G</text>
+        <rect x="60" y="190" width="100" height="34" rx="6" fill="#07120e" opacity=".9"/>
+        <text x="110" y="212" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#7cf5c4">MV-2611-A07</text>
+      </svg>
+    </div>
+
+    <div class="trial-card">
+      <form id="trialForm" novalidate>
+        <h3>Request your sachet</h3>
+        <fieldset>
+          <legend>Flavour</legend>
+          <div class="fl-pick" id="flPick"></div>
+        </fieldset>
+        <div class="grid2">
+          <div class="field"><label for="tName">Full name</label><input id="tName" name="name" autocomplete="name" placeholder="Aarav Mehta"><small></small></div>
+          <div class="field"><label for="tPhone">Phone</label><input id="tPhone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="98765 43210" maxlength="12"><small></small></div>
+        </div>
+        <div class="field"><label for="tAddr">Address</label><textarea id="tAddr" name="addr" rows="3" autocomplete="street-address" placeholder="Flat, building, street, area"></textarea><small></small></div>
+        <div class="grid2">
+          <div class="field"><label for="tCity">City</label><input id="tCity" name="city" autocomplete="address-level2" placeholder="Bengaluru"><small></small></div>
+          <div class="field"><label for="tPin">Pincode</label><input id="tPin" name="pin" inputmode="numeric" autocomplete="postal-code" placeholder="560001" maxlength="6"><small></small></div>
+        </div>
+        <button class="btn btn-mint btn-lg" type="submit"><span>Send my free sachet</span></button>
+        <p class="fine">Prototype: nothing is saved or sent anywhere.</p>
+      </form>
+
+      <div class="success" id="success" hidden>
+        <svg class="check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="var(--mint)" stroke-width="2"/><path d="M14 27l8 8 16-17" fill="none" stroke="var(--mint)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Your order is processed</h3>
+        <p id="sMsg"></p>
+        <dl class="receipt" id="sReceipt"></dl>
+        <button class="btn btn-ghost" type="button" id="sAgain">Place another request</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><b class="brand-sm">Verity</b><p>A trust layer concept for Man Matters whey.</p></div>
+    <p class="fine">Built from six customer interviews. All batch codes, lab results, flavours and sweetener percentages are sample or concept material. Competitor prices are indicative figures from public retail listings read in 2026.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
